@@ -15,8 +15,8 @@ source "$HOME/.cargo/env"
 # fnm
 brew install fnm
 fnm install --lts
-fnm use --lts
-fnm default "$(fnm current)"
+# fnm use --lts
+# fnm default "$(fnm current)"
 
 # Homebrew packages
 brew tap mihasic/term-toggle
@@ -34,7 +34,7 @@ brew install lazygit
 # brew install midnight-commander
 brew install neovim
 # brew install ollama
-brew install pnpm
+# brew install pnpm
 brew install ripgrep
 brew install sevenzip
 brew install starship
@@ -48,7 +48,7 @@ brew install git-lfs # Required by the Git LFS filters in .gitconfig.
 # brew install --cask codex
 brew install --cask font-caskaydia-cove-nerd-font
 brew install --cask font-jetbrains-mono
-brew install --cask ghostty
+# brew install --cask ghostty
 # brew install --cask google-chrome
 # brew install --cask iterm2
 # brew install --cask kitty

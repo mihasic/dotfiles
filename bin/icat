@@ -1,0 +1,25 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+if [ $# -lt 1 ]; then
+  echo "Usage: icat <image-file>" >&2
+  exit 1
+fi
+
+data=$(base64 < "$1" | tr -d '\n')
+first=1
+while [ -n "$data" ]; do
+  chunk="${data:0:4096}"
+  data="${data:4096}"
+  more=1
+  if [ -z "$data" ]; then
+    more=0
+  fi
+  if [ "$first" -eq 1 ]; then
+    printf "\033_Gf=100,a=T,m=%d;%s\033\\" "$more" "$chunk"
+    first=0
+  else
+    printf "\033_Gm=%d;%s\033\\" "$more" "$chunk"
+  fi
+done
+echo ""
