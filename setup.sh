@@ -44,6 +44,7 @@ brew install wget
 brew install yazi
 brew install zoxide
 brew install git-lfs # Required by the Git LFS filters in .gitconfig.
+brew install mcat
 
 # brew install --cask codex
 brew install --cask font-caskaydia-cove-nerd-font
